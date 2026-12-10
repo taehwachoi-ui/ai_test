@@ -1,0 +1,3 @@
+Hello, this is a test file created for the AI modernization study course.
+This file contains sample text for testing git workflow.
+Created on 2026-12-10.
