@@ -13,3 +13,9 @@ atexit.register(shutil.rmtree, MEDIA_ROOT, ignore_errors=True)
 PASSWORD_HASHERS = ["django.contrib.auth.hashers.MD5PasswordHasher"]
 
 EMAIL_BACKEND = "django.core.mail.backends.locmem.EmailBackend"
+
+# 브라우저 시험은 실제 DB 의 '복사본'으로 개발 서버를 띄운다 (test_7_browser.py).
+import os  # noqa: E402
+
+if os.environ.get("HARNESS_DB_COPY"):
+    DATABASES["default"]["NAME"] = os.environ["HARNESS_DB_COPY"]  # noqa: F405

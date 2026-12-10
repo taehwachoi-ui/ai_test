@@ -23,6 +23,22 @@ def test_page_fingerprint(client, snapshot, url):
     assert page_fingerprint(response.content.decode("utf-8")) == snapshot
 
 
+@pytest.mark.parametrize("url", live_page_urls())
+def test_api_page_values(client, snapshot, url):
+    """외부 연동 API: 페이지마다 /api/v2/pages/<id>/ 응답의 항목 이름과 값 전체."""
+    from wagtail.core.models import Page
+
+    page = Page.objects.get(url_path="/home" + url)
+    response = client.get(f"/api/v2/pages/{page.pk}/")
+    assert response.status_code == 200
+    assert response.json() == snapshot
+
+
+def test_api_page_listing_values(client, snapshot):
+    """외부 연동 API: 목록 응답(기본 필드) 전체."""
+    assert client.get("/api/v2/pages/?limit=100").json() == snapshot
+
+
 def test_sitemap_locations(client, snapshot):
     import re
 

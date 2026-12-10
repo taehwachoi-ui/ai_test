@@ -1,0 +1,31 @@
+# serializer version: 1
+# name: test_blog_list_order
+  list([
+    '/blog/icelandic-baking/',
+    '/blog/desserts-benefits/',
+    '/blog/bread-circuses/',
+    '/blog/joy-baking-soda/',
+    '/blog/sliced-bread/',
+    '/blog/wild-yeast/',
+  ])
+# ---
+# name: test_every_location_shows_hours_and_status
+  dict({
+    'akranes': 'This location is currently open',
+    'hofn': 'This location is currently open',
+    'london': 'This location is currently open',
+    'new-york': 'This location is currently open',
+    'reykjavik': 'This location is currently open',
+    'wellington': 'This location is currently open',
+  })
+# ---
+# name: test_menu_reaches_every_section
+  list([
+    '/breads/',
+    '/locations/',
+    '/blog/',
+    '/gallery/',
+    '/contact-us/',
+    '/about/',
+  ])
+# ---

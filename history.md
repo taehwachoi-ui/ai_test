@@ -57,3 +57,10 @@
 - 질문: 하네스·AGENTS.md·CLAUDE.md·history.md 를 "0단계 기준선"으로 커밋하고 origin(ai_test, 공개 저장소)에 push 할까요?
 - 답변(사용자): "모두 추천대로 진행하고 커밋만 해주세요."
 - 반영: 커밋만 했다. push 는 하지 않았다.
+
+## 2026-12-10 · 요청서(notes/request.md)와 하네스의 빈 곳
+- 질문: 하네스가 못 보는 세 가지(☰ 메뉴 동작, API 값, 실제 DB 데이터)를 어떻게 메울까요?
+  추천: 실제 브라우저 시험(Playwright), API 응답 값 전체 스냅샷, 실제 DB 읽기 전용 비교.
+- 답변(사용자): "추천대로 빈 곳을 메우고 커밋해주세요."
+- 반영: test_5_request.py(요청서 항목별), test_6_data.py(실제 DB), test_7_browser.py(Chromium),
+  test_2_golden.py 에 API 값 스냅샷 추가. 207 passed, 2 xfailed. 기존 스냅샷은 바꾸지 않았다(추가만).

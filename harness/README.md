@@ -8,7 +8,7 @@ uv pip install --python .venv/Scripts/python.exe -r harness/requirements.txt
 .venv/Scripts/python.exe -m pytest harness            # 전체
 .venv/Scripts/python.exe -m pytest harness -m smoke   # 층별: smoke / golden / structure / integrity
 ```
-기준선 결과: **161 passed, 2 xfailed** (약 25초).
+기준선 결과: **207 passed, 2 xfailed** (약 50초).
 
 ## 5개 층
 | 층 | 파일 | 확인하는 것 |
@@ -18,6 +18,12 @@ uv pip install --python .venv/Scripts/python.exe -r harness/requirements.txt
 | 3 구조 | `test_3_structure.py` | 페이지 트리, 부모/자식 규칙, 콘텐츠 개수, 글 작성→발행 흐름, 비공개 처리, API 응답 필드 |
 | 4 정합성 | `test_4_integrity.py` | `manage.py check`, 마이그레이션, 모든 템플릿 컴파일 |
 | 5 보안 | `baseline/pip-audit.txt` | 알려진 취약점 목록 (pytest 밖에서 실행) |
+| 요청서 | `test_5_request.py` | `notes/request.md` 유지할 기능 항목별: 메뉴·블로그 순서/태그·빵 원산지/종류·매장 영업시간/상태·검색·문의 감사 화면 |
+| 실제 DB | `test_6_data.py` | 실제 `bakerydemodb` 를 읽기 전용으로 열어 페이지 31개·이미지 37개와 이미지 파일 존재 확인 |
+| 브라우저 | `test_7_browser.py` | Chromium 으로 위 메뉴 이동, 좁은 화면 ☰ 단추 열림 (실제 DB 복사본으로 서버를 따로 띄움) |
+
+외부 연동 API 는 `test_2_golden.py` 에서 페이지별 `/api/v2/pages/<id>/` 와 목록 응답의 항목 이름과 **값 전체**를 스냅샷으로 비교한다.
+브라우저 시험 준비: `.venv/Scripts/python.exe -m playwright install chromium` (한 번)
 
 ## 구성
 - `settings.py` — 개발 설정 + 미디어를 임시 폴더로(작업 폴더를 더럽히지 않음)

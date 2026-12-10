@@ -1,4 +1,811 @@
 # serializer version: 1
+# name: test_api_page_listing_values
+  dict({
+    'message': 'limit cannot be higher than 20',
+  })
+# ---
+# name: test_api_page_values[/]
+  dict({
+    'id': 60,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+      'first_published_at': '2019-02-10T16:24:31.388000Z',
+      'html_url': 'http://127.0.0.1:8000/',
+      'locale': 'en',
+      'parent': None,
+      'search_description': '',
+      'seo_title': 'Home',
+      'show_in_menus': False,
+      'slug': 'home',
+      'type': 'base.HomePage',
+    }),
+    'title': 'Welcome to the Wagtail Bakery!',
+  })
+# ---
+# name: test_api_page_values[/about/]
+  dict({
+    'id': 76,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/76/',
+      'first_published_at': '2019-03-17T07:03:16.637000Z',
+      'html_url': 'http://127.0.0.1:8000/about/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': True,
+      'slug': 'about',
+      'type': 'base.StandardPage',
+    }),
+    'title': 'About',
+  })
+# ---
+# name: test_api_page_values[/blog/]
+  dict({
+    'id': 61,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+      'first_published_at': '2019-02-10T16:25:47.179000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': 'Wagtail Bakeries Blog',
+      'show_in_menus': True,
+      'slug': 'blog',
+      'type': 'blog.BlogIndexPage',
+    }),
+    'title': 'Blog',
+  })
+# ---
+# name: test_api_page_values[/blog/bread-circuses/]
+  dict({
+    'id': 68,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/68/',
+      'first_published_at': '2019-02-15T07:42:52.978000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/bread-circuses/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bread-circuses',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'Bread and Circuses',
+  })
+# ---
+# name: test_api_page_values[/blog/desserts-benefits/]
+  dict({
+    'id': 77,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/77/',
+      'first_published_at': '2019-03-22T06:31:05.324000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/desserts-benefits/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'desserts-benefits',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'Desserts with Benefits',
+  })
+# ---
+# name: test_api_page_values[/blog/icelandic-baking/]
+  dict({
+    'id': 72,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/72/',
+      'first_published_at': '2019-02-21T08:07:11.832000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/icelandic-baking/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'icelandic-baking',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'The Great Icelandic Baking Show',
+  })
+# ---
+# name: test_api_page_values[/blog/joy-baking-soda/]
+  dict({
+    'id': 73,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/73/',
+      'first_published_at': '2019-02-21T08:12:04.176000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/joy-baking-soda/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'joy-baking-soda',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'The Joy of (Baking) Soda',
+  })
+# ---
+# name: test_api_page_values[/blog/sliced-bread/]
+  dict({
+    'id': 74,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/74/',
+      'first_published_at': '2019-02-21T08:17:21.604000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/sliced-bread/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'sliced-bread',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'The Greatest Thing Since Sliced Bread',
+  })
+# ---
+# name: test_api_page_values[/blog/wild-yeast/]
+  dict({
+    'id': 62,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/62/',
+      'first_published_at': '2019-02-10T16:26:58.040000Z',
+      'html_url': 'http://127.0.0.1:8000/blog/wild-yeast/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 61,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/61/',
+          'html_url': 'http://127.0.0.1:8000/blog/',
+          'type': 'blog.BlogIndexPage',
+        }),
+        'title': 'Blog',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'wild-yeast',
+      'type': 'blog.BlogPage',
+    }),
+    'title': 'Tracking Wild Yeast',
+  })
+# ---
+# name: test_api_page_values[/breads/]
+  dict({
+    'id': 3,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+      'first_published_at': '2019-02-10T11:34:11.560000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': True,
+      'slug': 'breads',
+      'type': 'breads.BreadsIndexPage',
+    }),
+    'title': 'Breads',
+  })
+# ---
+# name: test_api_page_values[/breads/anadama-bread/]
+  dict({
+    'id': 34,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/34/',
+      'first_published_at': '2019-02-10T13:00:21.882000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/anadama-bread/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'anadama-bread',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Anadama',
+  })
+# ---
+# name: test_api_page_values[/breads/anpan/]
+  dict({
+    'id': 35,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/35/',
+      'first_published_at': '2019-02-10T13:00:21.931000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/anpan/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'anpan',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Anpan',
+  })
+# ---
+# name: test_api_page_values[/breads/appam-hoppers/]
+  dict({
+    'id': 36,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/36/',
+      'first_published_at': '2019-02-10T13:00:21.980000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/appam-hoppers/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'appam-hoppers',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Appam',
+  })
+# ---
+# name: test_api_page_values[/breads/arepa/]
+  dict({
+    'id': 37,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/37/',
+      'first_published_at': '2019-02-10T13:00:22.029000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/arepa/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'arepa',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Arepa',
+  })
+# ---
+# name: test_api_page_values[/breads/bagel/]
+  dict({
+    'id': 39,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/39/',
+      'first_published_at': '2019-02-10T13:00:22.127000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/bagel/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bagel',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Bagel',
+  })
+# ---
+# name: test_api_page_values[/breads/baguette-french-stick-french-bread/]
+  dict({
+    'id': 40,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/40/',
+      'first_published_at': '2019-02-10T13:00:22.180000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'baguette-french-stick-french-bread',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Baguette',
+  })
+# ---
+# name: test_api_page_values[/breads/bammy/]
+  dict({
+    'id': 42,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/42/',
+      'first_published_at': '2019-02-10T13:00:22.274000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/bammy/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bammy',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Bammy',
+  })
+# ---
+# name: test_api_page_values[/breads/bazin/]
+  dict({
+    'id': 49,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/49/',
+      'first_published_at': '2019-02-10T13:00:22.655000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/bazin/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bazin',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Bazin',
+  })
+# ---
+# name: test_api_page_values[/breads/bhakri/]
+  dict({
+    'id': 53,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/53/',
+      'first_published_at': '2019-02-10T13:00:22.866000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/bhakri/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bhakri',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Bhakri',
+  })
+# ---
+# name: test_api_page_values[/breads/black-bread/]
+  dict({
+    'id': 57,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/57/',
+      'first_published_at': '2019-02-10T13:00:23.065000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/black-bread/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'black-bread',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Black bread',
+  })
+# ---
+# name: test_api_page_values[/breads/bolani/]
+  dict({
+    'id': 59,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/59/',
+      'first_published_at': '2019-02-10T13:00:23.169000Z',
+      'html_url': 'http://127.0.0.1:8000/breads/bolani/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 3,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/3/',
+          'html_url': 'http://127.0.0.1:8000/breads/',
+          'type': 'breads.BreadsIndexPage',
+        }),
+        'title': 'Breads',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'bolani',
+      'type': 'breads.BreadPage',
+    }),
+    'title': 'Bolani',
+  })
+# ---
+# name: test_api_page_values[/contact-us/]
+  dict({
+    'id': 69,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/69/',
+      'first_published_at': '2019-02-15T16:55:56.085000Z',
+      'html_url': 'http://127.0.0.1:8000/contact-us/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': True,
+      'slug': 'contact-us',
+      'type': 'base.FormPage',
+    }),
+    'title': 'Contact Us',
+  })
+# ---
+# name: test_api_page_values[/gallery/]
+  dict({
+    'id': 70,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/70/',
+      'first_published_at': '2019-02-17T07:51:47.230000Z',
+      'html_url': 'http://127.0.0.1:8000/gallery/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': True,
+      'slug': 'gallery',
+      'type': 'base.GalleryPage',
+    }),
+    'title': 'Gallery',
+  })
+# ---
+# name: test_api_page_values[/locations/]
+  dict({
+    'id': 63,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+      'first_published_at': '2019-02-10T16:39:04.527000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 60,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/60/',
+          'html_url': 'http://127.0.0.1:8000/',
+          'type': 'base.HomePage',
+        }),
+        'title': 'Welcome to the Wagtail Bakery!',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': True,
+      'slug': 'locations',
+      'type': 'locations.LocationsIndexPage',
+    }),
+    'title': 'Locations',
+  })
+# ---
+# name: test_api_page_values[/locations/akranes/]
+  dict({
+    'id': 79,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/79/',
+      'first_published_at': '2019-02-11T23:10:22.386000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/akranes/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'akranes',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Akranes',
+  })
+# ---
+# name: test_api_page_values[/locations/hofn/]
+  dict({
+    'id': 78,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/78/',
+      'first_published_at': '2019-02-11T23:10:22.386000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/hofn/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'hofn',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Höfn',
+  })
+# ---
+# name: test_api_page_values[/locations/london/]
+  dict({
+    'id': 66,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/66/',
+      'first_published_at': '2019-02-11T23:13:20.488000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/london/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'london',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Vik',
+  })
+# ---
+# name: test_api_page_values[/locations/new-york/]
+  dict({
+    'id': 64,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/64/',
+      'first_published_at': '2019-02-10T16:39:55.909000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/new-york/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'new-york',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Hof',
+  })
+# ---
+# name: test_api_page_values[/locations/reykjavik/]
+  dict({
+    'id': 65,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/65/',
+      'first_published_at': '2019-02-11T23:10:22.386000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/reykjavik/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'reykjavik',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Reykjavik',
+  })
+# ---
+# name: test_api_page_values[/locations/wellington/]
+  dict({
+    'id': 67,
+    'meta': dict({
+      'alias_of': None,
+      'detail_url': 'http://127.0.0.1:8000/api/v2/pages/67/',
+      'first_published_at': '2019-02-11T23:15:58.149000Z',
+      'html_url': 'http://127.0.0.1:8000/locations/wellington/',
+      'locale': 'en',
+      'parent': dict({
+        'id': 63,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/pages/63/',
+          'html_url': 'http://127.0.0.1:8000/locations/',
+          'type': 'locations.LocationsIndexPage',
+        }),
+        'title': 'Locations',
+      }),
+      'search_description': '',
+      'seo_title': '',
+      'show_in_menus': False,
+      'slug': 'wellington',
+      'type': 'locations.LocationPage',
+    }),
+    'title': 'Selfoss',
+  })
+# ---
 # name: test_contact_form_submission
   "Contact Us Thanks! We've received your message and will get back to you shortly."
 # ---
