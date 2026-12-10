@@ -138,3 +138,55 @@ def test_contact_shows_thank_you(client):
     assert thank_you, "감사 문구가 비어 있다"
     shown = BeautifulSoup(response.content.decode("utf-8"), "html.parser").get_text(" ").split()
     assert " ".join(thank_you) in " ".join(shown)
+
+
+# keep.md 보강 항목 ------------------------------------------------------------
+def test_header_search_box_goes_to_results(client):
+    """머리글 검색창(action=/search, name=q)으로 보내면 검색 결과 화면이 뜬다."""
+    form = _soup(client, "/").find("form", class_="search")
+    assert form["action"] == "/search" and form.find("input", attrs={"name": "q"})
+    response = client.get(form["action"], {"q": "bread"}, follow=True)
+    assert response.status_code == 200
+    assert "/breads/" in response.content.decode("utf-8")
+
+
+def test_404_page_content(client, snapshot):
+    from harness.fingerprint import page_fingerprint
+
+    response = client.get("/no-such-page/")
+    assert response.status_code == 404
+    assert page_fingerprint(response.content.decode("utf-8")) == snapshot
+
+
+def test_location_page_has_google_map(client):
+    """지도 자체는 외부 API 키가 필요해 그리지 않고, 지도 자리와 지도 스크립트가 있는지만 본다."""
+    from bakerydemo.locations.models import LocationPage
+
+    for location in LocationPage.objects.live():
+        soup = _soup(client, location.url)
+        assert soup.find(id="map"), location.slug
+        scripts = [s.get("src", "") for s in soup.find_all("script")]
+        assert any("maps.googleapis.com/maps/api/js?key=" in s for s in scripts), location.slug
+
+
+def test_search_no_results_message(client, snapshot):
+    main = _soup(client, "/search/?q=zzqxnothing").find("main")
+    assert " ".join(main.get_text(" ").split()) == snapshot
+
+
+def test_contact_required_field_errors(client, snapshot):
+    from wagtail.contrib.forms.models import FormSubmission
+
+    before = FormSubmission.objects.count()
+    response = client.post("/contact-us/", {})
+    assert response.status_code == 200
+    assert FormSubmission.objects.count() == before
+    main = BeautifulSoup(response.content.decode("utf-8"), "html.parser").find("main")
+    assert " ".join(main.get_text(" ").split()) == snapshot
+
+
+@pytest.mark.parametrize("url", ["/api/v2/images/", "/api/v2/documents/"])
+def test_api_images_documents_values(client, snapshot, url):
+    from harness.fingerprint import api_all
+
+    assert api_all(client, url) == snapshot

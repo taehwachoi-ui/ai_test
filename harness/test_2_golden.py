@@ -8,7 +8,7 @@
 import pytest
 from bs4 import BeautifulSoup
 
-from harness.fingerprint import page_fingerprint
+from harness.fingerprint import api_all, page_fingerprint
 from harness.pages import EXTRA_PUBLIC_URLS, live_page_urls
 
 pytestmark = [pytest.mark.golden, pytest.mark.django_db]
@@ -35,8 +35,8 @@ def test_api_page_values(client, snapshot, url):
 
 
 def test_api_page_listing_values(client, snapshot):
-    """외부 연동 API: 목록 응답(기본 필드) 전체."""
-    assert client.get("/api/v2/pages/?limit=100").json() == snapshot
+    """외부 연동 API: 목록 응답(기본 필드) 전체. 한 번에 최대 20개라 나눠 받는다."""
+    assert api_all(client, "/api/v2/pages/") == snapshot
 
 
 def test_sitemap_locations(client, snapshot):

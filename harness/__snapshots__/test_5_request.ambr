@@ -1,4 +1,458 @@
 # serializer version: 1
+# name: test_404_page_content
+  dict({
+    'forms': list([
+      dict({
+        'fields': list([
+          'q',
+        ]),
+        'method': 'get',
+      }),
+    ]),
+    'headings': list([
+      'h1: Page not found',
+      'h2: Sorry, this page could not be found.',
+    ]),
+    'images': list([
+    ]),
+    'links': list([
+      '/',
+      '#',
+      '/breads/',
+      '/locations/',
+      '/blog/',
+      '/gallery/',
+      '/contact-us/',
+      '/about/',
+      'https://github.com/wagtail/wagtail',
+      'https://twitter.com/wagtailcms',
+      'https://wagtail.org/',
+    ]),
+    'main_text': 'Page not found Sorry, this page could not be found.',
+    'title': 'Wagtail demo bakery',
+  })
+# ---
+# name: test_api_images_documents_values[/api/v2/documents/]
+  dict({
+    'items': list([
+    ]),
+    'total_count': 0,
+  })
+# ---
+# name: test_api_images_documents_values[/api/v2/images/]
+  dict({
+    'items': list([
+      dict({
+        'id': 8,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/8/',
+          'download_url': '/media/original_images/roberta_johnson.jpeg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Roberta Johnson',
+      }),
+      dict({
+        'id': 9,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/9/',
+          'download_url': '/media/original_images/breads1.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 1',
+      }),
+      dict({
+        'id': 10,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/10/',
+          'download_url': '/media/original_images/breads2.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 2',
+      }),
+      dict({
+        'id': 11,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/11/',
+          'download_url': '/media/original_images/breads3.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 3',
+      }),
+      dict({
+        'id': 12,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/12/',
+          'download_url': '/media/original_images/breads4.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 4',
+      }),
+      dict({
+        'id': 14,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/14/',
+          'download_url': '/media/original_images/bread5.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 5',
+      }),
+      dict({
+        'id': 15,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/15/',
+          'download_url': '/media/original_images/bread6.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Breads 6',
+      }),
+      dict({
+        'id': 21,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/21/',
+          'download_url': '/media/original_images/yeast.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Yeast',
+      }),
+      dict({
+        'id': 22,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/22/',
+          'download_url': '/media/original_images/Bedouins_making_bread.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bedouins',
+      }),
+      dict({
+        'id': 23,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/23/',
+          'download_url': '/media/original_images/Olandshvedebrod_6082070226.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Ølandshvedebrød',
+      }),
+      dict({
+        'id': 24,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/24/',
+          'download_url': '/media/original_images/soda_bread.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Soda Bread',
+      }),
+      dict({
+        'id': 25,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/25/',
+          'download_url': '/media/original_images/sliced.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Sandwich Bread',
+      }),
+      dict({
+        'id': 26,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/26/',
+          'download_url': '/media/original_images/Anadama_bread_1.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Anadama_bread',
+      }),
+      dict({
+        'id': 28,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/28/',
+          'download_url': '/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Appam',
+      }),
+      dict({
+        'id': 29,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/29/',
+          'download_url': '/media/original_images/Arepa_asada.JPG',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Arepa',
+      }),
+      dict({
+        'id': 30,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/30/',
+          'download_url': '/media/original_images/Bagel.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bagel',
+      }),
+      dict({
+        'id': 31,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/31/',
+          'download_url': '/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Baguette',
+      }),
+      dict({
+        'id': 32,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/32/',
+          'download_url': '/media/original_images/Bammies.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bammies',
+      }),
+      dict({
+        'id': 33,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/33/',
+          'download_url': '/media/original_images/Bazin.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bazin',
+      }),
+      dict({
+        'id': 34,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/34/',
+          'download_url': '/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bunanpankatori',
+      }),
+      dict({
+        'id': 35,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/35/',
+          'download_url': '/media/original_images/Belgische_waffeln.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Belgian Waffle',
+      }),
+      dict({
+        'id': 36,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/36/',
+          'download_url': '/media/original_images/Bolani_Afghan_bread_01.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Afghan Bolani',
+      }),
+      dict({
+        'id': 37,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/37/',
+          'download_url': '/media/original_images/Breads_1.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Misc Breads',
+      }),
+      dict({
+        'id': 39,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/39/',
+          'download_url': '/media/original_images/Sourdough_rye_with_walnuts.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Rye Bread',
+      }),
+      dict({
+        'id': 40,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/40/',
+          'download_url': '/media/original_images/Bhakri_1.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Bhakri',
+      }),
+      dict({
+        'id': 41,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/41/',
+          'download_url': '/media/original_images/sprint_crew.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Sprint Crew',
+      }),
+      dict({
+        'id': 42,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/42/',
+          'download_url': '/media/original_images/bakingsoda.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Baking Soda',
+      }),
+      dict({
+        'id': 43,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/43/',
+          'download_url': '/media/original_images/bostoncream.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Boston Cream Pie',
+      }),
+      dict({
+        'id': 44,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/44/',
+          'download_url': '/media/original_images/aevar-gudmundsson-selfoss.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Image by Ævar Guðmundsson',
+      }),
+      dict({
+        'id': 45,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/45/',
+          'download_url': '/media/original_images/reykjavik-sverrir-thorolfsson.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Image by Sverrir Thorolfsson',
+      }),
+      dict({
+        'id': 46,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/46/',
+          'download_url': '/media/original_images/hof-cornell-university-filter.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Glacier descending near Hof',
+      }),
+      dict({
+        'id': 47,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/47/',
+          'download_url': '/media/original_images/vik.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Old buildings above Vik',
+      }),
+      dict({
+        'id': 48,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/48/',
+          'download_url': '/media/original_images/Hofn.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Höfn from above',
+      }),
+      dict({
+        'id': 49,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/49/',
+          'download_url': '/media/original_images/Akranes.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Akranes',
+      }),
+      dict({
+        'id': 51,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/51/',
+          'download_url': '/media/original_images/muddy_waters_hUPkmSW.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Muddy Waters',
+      }),
+      dict({
+        'id': 52,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/52/',
+          'download_url': '/media/original_images/olivia_ava.jpeg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': 'Olivia Ava',
+      }),
+      dict({
+        'id': 53,
+        'meta': dict({
+          'detail_url': 'http://127.0.0.1:8000/api/v2/images/53/',
+          'download_url': '/media/original_images/lightnin_hopkins.jpg',
+          'tags': list([
+          ]),
+          'type': 'wagtailimages.Image',
+        }),
+        'title': "Lightnin' Hopkins",
+      }),
+    ]),
+    'total_count': 37,
+  })
+# ---
 # name: test_blog_list_order
   list([
     '/blog/icelandic-baking/',
@@ -8,6 +462,9 @@
     '/blog/sliced-bread/',
     '/blog/wild-yeast/',
   ])
+# ---
+# name: test_contact_required_field_errors
+  'Contact Us We\'d love to hear from you! Drop us a line to let us know what you liked or didn\'t like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the "To Address" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What\'s on your mind?'
 # ---
 # name: test_every_location_shows_hours_and_status
   dict({
@@ -28,4 +485,7 @@
     '/contact-us/',
     '/about/',
   ])
+# ---
+# name: test_search_no_results_message
+  'Search results No results found'
 # ---

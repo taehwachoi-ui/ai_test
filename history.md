@@ -64,3 +64,13 @@
 - 답변(사용자): "추천대로 빈 곳을 메우고 커밋해주세요."
 - 반영: test_5_request.py(요청서 항목별), test_6_data.py(실제 DB), test_7_browser.py(Chromium),
   test_2_golden.py 에 API 값 스냅샷 추가. 207 passed, 2 xfailed. 기존 스냅샷은 바꾸지 않았다(추가만).
+
+## 2026-12-10 · 유지 기능 체크리스트 파일
+- 질문: "파일은 만들지 말고 답으로 보여 줘"와 "note/keep.md 에 적어줘"가 함께 있습니다.
+  1) keep.md 파일을 만들까요, 답으로만 보여 드릴까요?
+  2) 만든다면 위치는 기존 폴더 `notes/keep.md` 인가요, 새 폴더 `note/keep.md` 인가요?
+- 답변(사용자): "notes/keep.md로 만들고 추천대로 진행해주세요."
+- 반영: notes/keep.md 작성(항목마다 확인하는 테스트 표시). 하네스가 못 보던 항목(검색창, 404 내용, 지도 자리,
+  결과 없음 안내, 필수 항목 오류, images/documents API 값)을 test_5_request.py 에 추가.
+  진행 중 발견: 지난 커밋의 API 목록 스냅샷이 실제 목록이 아니라 'limit 20 초과' 오류를 기록하고 있었다(에이전트의 테스트 실수).
+  20개씩 나눠 받도록 고쳤고 그 스냅샷 1개만 갱신했다. 결과 214 passed, 2 xfailed.

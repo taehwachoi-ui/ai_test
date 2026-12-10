@@ -50,3 +50,16 @@ def page_fingerprint(html):
             for form in soup.find_all("form")
         ],
     }
+
+
+def api_all(client, path, page_size=20):
+    """Wagtail API 목록을 끝까지 나눠 받아 하나로 합친다 (한 번에 최대 20개)."""
+    items, offset = [], 0
+    while True:
+        sep = "&" if "?" in path else "?"
+        data = client.get(f"{path}{sep}limit={page_size}&offset={offset}").json()
+        assert "items" in data, data
+        items += data["items"]
+        offset += page_size
+        if offset >= data["meta"]["total_count"]:
+            return {"total_count": data["meta"]["total_count"], "items": items}
