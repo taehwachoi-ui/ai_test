@@ -62,11 +62,12 @@ ADMIN_URLS = [
     "/admin/users/",
     "/admin/forms/",
     "/admin/reports/site-history/",
-    # wagtail_hooks.py 의 modeladmin 메뉴
-    "/admin/base/people/",
-    "/admin/base/footertext/",
-    "/admin/breads/breadingredient/",
-    "/admin/breads/breadtype/",
-    "/admin/breads/country/",
+    # wagtail_hooks.py 메뉴의 모델 5개. modeladmin 주소(/admin/base/people/ 등)는 Wagtail 6.0 에서
+    # modeladmin 과 함께 사라지므로, 2.16 과 새 버전 모두에 있는 스니펫 목록 주소로 확인한다. (gap.md A11)
+    "/admin/snippets/base/people/",
+    "/admin/snippets/base/footertext/",
+    "/admin/snippets/breads/breadingredient/",
+    "/admin/snippets/breads/breadtype/",
+    "/admin/snippets/breads/country/",
     "/django-admin/",
 ]

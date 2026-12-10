@@ -44,7 +44,7 @@ def test_unknown_url_is_404(client):
 
 def test_every_page_edit_screen_opens(admin_client):
     """페이지 종류별 관리자 편집 화면(패널 정의)이 깨지지 않았는가."""
-    from wagtail.core.models import Page
+    from harness.compat import Page
 
     seen = set()
     for page in Page.objects.filter(depth__gte=2).specific():

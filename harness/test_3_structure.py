@@ -7,7 +7,7 @@ pytestmark = [pytest.mark.structure, pytest.mark.django_db]
 
 
 def test_page_tree(snapshot):
-    from wagtail.core.models import Page
+    from harness.compat import Page
 
     tree = [
         f"{'  ' * (p.depth - 1)}{p.slug} [{type(p).__name__}] live={p.live}"
@@ -18,7 +18,7 @@ def test_page_tree(snapshot):
 
 def test_parent_child_rules(snapshot):
     """어떤 페이지 아래에 어떤 페이지를 만들 수 있는가 (subpage_types / parent_page_types)."""
-    from wagtail.core.models import get_page_models
+    from harness.compat import get_page_models
 
     rules = {
         model.__name__: sorted(m.__name__ for m in model.clean_subpage_models())

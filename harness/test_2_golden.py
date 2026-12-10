@@ -26,7 +26,7 @@ def test_page_fingerprint(client, snapshot, url):
 @pytest.mark.parametrize("url", live_page_urls())
 def test_api_page_values(client, snapshot, url):
     """외부 연동 API: 페이지마다 /api/v2/pages/<id>/ 응답의 항목 이름과 값 전체."""
-    from wagtail.core.models import Page
+    from harness.compat import Page
 
     page = Page.objects.get(url_path="/home" + url)
     response = client.get(f"/api/v2/pages/{page.pk}/")
