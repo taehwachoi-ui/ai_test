@@ -1,0 +1,153 @@
+# serializer version: 1
+# name: test_api_page_detail_shape[fields]
+  list([
+    'id',
+    'meta',
+    'title',
+  ])
+# ---
+# name: test_api_page_detail_shape[meta]
+  list([
+    'alias_of',
+    'detail_url',
+    'first_published_at',
+    'html_url',
+    'locale',
+    'parent',
+    'search_description',
+    'seo_title',
+    'show_in_menus',
+    'slug',
+    'type',
+  ])
+# ---
+# name: test_content_counts
+  dict({
+    'base.FooterText': 1,
+    'base.People': 4,
+    'blog.BlogPage': 6,
+    'breads.BreadIngredient': 5,
+    'breads.BreadPage': 11,
+    'breads.BreadType': 18,
+    'breads.Country': 25,
+    'locations.LocationPage': 6,
+    'wagtailimages.Image': 37,
+  })
+# ---
+# name: test_page_tree
+  list([
+    'root [Page] live=True',
+    '  home [HomePage] live=True',
+    '    breads [BreadsIndexPage] live=True',
+    '      anadama-bread [BreadPage] live=True',
+    '      anpan [BreadPage] live=True',
+    '      appam-hoppers [BreadPage] live=True',
+    '      arepa [BreadPage] live=True',
+    '      bagel [BreadPage] live=True',
+    '      baguette-french-stick-french-bread [BreadPage] live=True',
+    '      bammy [BreadPage] live=True',
+    '      bazin [BreadPage] live=True',
+    '      bhakri [BreadPage] live=True',
+    '      black-bread [BreadPage] live=True',
+    '      bolani [BreadPage] live=True',
+    '    locations [LocationsIndexPage] live=True',
+    '      new-york [LocationPage] live=True',
+    '      reykjavik [LocationPage] live=True',
+    '      london [LocationPage] live=True',
+    '      wellington [LocationPage] live=True',
+    '      hofn [LocationPage] live=True',
+    '      akranes [LocationPage] live=True',
+    '    blog [BlogIndexPage] live=True',
+    '      wild-yeast [BlogPage] live=True',
+    '      bread-circuses [BlogPage] live=True',
+    '      icelandic-baking [BlogPage] live=True',
+    '      joy-baking-soda [BlogPage] live=True',
+    '      sliced-bread [BlogPage] live=True',
+    '      desserts-benefits [BlogPage] live=True',
+    '    gallery [GalleryPage] live=True',
+    '    contact-us [FormPage] live=True',
+    '    about [StandardPage] live=True',
+  ])
+# ---
+# name: test_parent_child_rules
+  dict({
+    'BlogIndexPage': list([
+      'BlogPage',
+    ]),
+    'BlogPage': list([
+    ]),
+    'BreadPage': list([
+      'BlogIndexPage',
+      'BlogPage',
+      'BreadPage',
+      'BreadsIndexPage',
+      'FormPage',
+      'GalleryPage',
+      'HomePage',
+      'LocationPage',
+      'LocationsIndexPage',
+      'Page',
+      'StandardPage',
+    ]),
+    'BreadsIndexPage': list([
+      'BreadPage',
+    ]),
+    'FormPage': list([
+      'BlogIndexPage',
+      'BlogPage',
+      'BreadPage',
+      'BreadsIndexPage',
+      'FormPage',
+      'GalleryPage',
+      'HomePage',
+      'LocationPage',
+      'LocationsIndexPage',
+      'Page',
+      'StandardPage',
+    ]),
+    'GalleryPage': list([
+    ]),
+    'HomePage': list([
+      'BlogIndexPage',
+      'BlogPage',
+      'BreadPage',
+      'BreadsIndexPage',
+      'FormPage',
+      'GalleryPage',
+      'HomePage',
+      'LocationPage',
+      'LocationsIndexPage',
+      'Page',
+      'StandardPage',
+    ]),
+    'LocationPage': list([
+      'BlogIndexPage',
+      'BlogPage',
+      'BreadPage',
+      'BreadsIndexPage',
+      'FormPage',
+      'GalleryPage',
+      'HomePage',
+      'LocationPage',
+      'LocationsIndexPage',
+      'Page',
+      'StandardPage',
+    ]),
+    'LocationsIndexPage': list([
+      'LocationPage',
+    ]),
+    'StandardPage': list([
+      'BlogIndexPage',
+      'BlogPage',
+      'BreadPage',
+      'BreadsIndexPage',
+      'FormPage',
+      'GalleryPage',
+      'HomePage',
+      'LocationPage',
+      'LocationsIndexPage',
+      'Page',
+      'StandardPage',
+    ]),
+  })
+# ---

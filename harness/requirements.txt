@@ -1,0 +1,8 @@
+# 하네스 전용 도구. 앱 의존성(requirements/)과 분리해서 관리한다.
+# 설치: uv pip install --python .venv/Scripts/python.exe -r harness/requirements.txt
+pytest==9.2.0
+pytest-django==4.14.0
+syrupy==6.1.1
+pip-audit==2.10.1
+# 페이지 지문 추출용. 앱(wagtail)도 쓰지만 하네스가 직접 의존하므로 명시한다.
+beautifulsoup4>=4.9
